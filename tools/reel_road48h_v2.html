@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url(Cairo.ttf);font-weight:200 1000}
+@font-face{font-family:HebF;src:url(NotoSansHebrew-SemiBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:linear-gradient(180deg,#0B1A33 0%,#13294B 60%,#1A3565 100%);font-family:Cairo,HebF,sans-serif;color:#fff;position:relative}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(233,201,119,.10),rgba(0,0,0,0) 55%)}
+.top{position:absolute;top:150px;left:0;right:0;text-align:center}
+.top img{width:200px}
+.top .ln{width:140px;height:3px;background:#C8A96A;margin:18px auto 0}
+.scene{position:absolute;left:70px;right:70px;top:330px;height:1200px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0}
+.gold{color:#E9C977}
+.h1{font-weight:900;font-size:108px;line-height:1.25}
+.big48{font-weight:900;font-size:470px;line-height:.95;color:#E9C977;letter-spacing:-6px;font-family:Cairo}
+.saa{font-weight:900;font-size:130px;line-height:1.1;color:#E9C977;margin-top:-10px}
+.sub{font-weight:500;font-size:66px;line-height:1.5;color:#F3EEE2}
+.circ{width:230px;height:230px;border:7px solid #E9C977;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:150px;color:#E9C977;line-height:1;margin-bottom:60px}
+.st{font-weight:900;font-size:104px;line-height:1.3}
+.ss{font-weight:500;font-size:62px;line-height:1.55;color:#E6E1D6;margin-top:40px}
+.dots{position:absolute;top:1530px;left:0;right:0;display:flex;justify-content:center;gap:22px;opacity:0}
+.dots i{width:22px;height:22px;border-radius:50%;background:rgba(233,201,119,.25);display:block}
+.dots i.on{background:#E9C977}
+.foot{position:absolute;bottom:250px;left:0;right:0;text-align:center;font-size:40px;font-weight:600;color:#C8A96A}
+.foot b{font-family:HebF;font-weight:600}
+/* CTA */
+#cta{top:300px;height:1350px;justify-content:flex-start}
+.ph{width:420px;height:420px;border-radius:50%;border:7px solid #E9C977;background:url(nimr_photo.png) center/cover;margin-top:10px}
+.nm{font-weight:900;font-size:96px;color:#E9C977;margin-top:30px;line-height:1.2}
+.of{font-size:42px;font-weight:600;color:#F3EEE2;margin-top:6px}
+.of b{font-family:HebF;font-weight:600}
+.ca{font-weight:800;font-size:64px;margin-top:44px;line-height:1.3}
+.btn{margin-top:30px;background:linear-gradient(180deg,#FEEA89,#E9C977 45%,#C8A96A);color:#0B1A33;border-radius:999px;padding:14px 70px 22px;font-weight:900;font-size:104px;direction:ltr;line-height:1.25}
+.share{font-size:46px;font-weight:600;color:#E9C977;margin-top:30px}
+.disc{font-size:36px;font-weight:500;color:#cfd6e4;margin-top:26px;line-height:1.5}
+</style></head><body>
+<div class="glow"></div>
+<div class="top" id="top"><img src="mark.png"><div class="ln"></div></div>
+
+<div class="scene" id="s0">
+  <div class="h1" id="hk1" style="font-size:102px;white-space:nowrap">صار معك حادث طرق؟</div>
+  <div class="big48" id="hk48">48</div>
+  <div class="saa" id="hksaa">ساعة</div>
+  <div class="sub" id="hk2" style="margin-top:30px">أول 48 ساعة بتفرق كثير بملفك</div>
+</div>
+
+<div class="scene" id="s1">
+  <div class="h1">شو لازم تعمل؟</div>
+  <div class="h1 gold" style="font-size:150px;margin-top:20px">4 خطوات</div>
+  <div class="sub" style="margin-top:30px">من أول يوم بعد الحادث</div>
+</div>
+
+<div class="scene" id="st1"><div class="circ">1</div><div class="st">روح على الطوارئ<br>أو الطبيب</div><div class="ss">حتى لو حاسس حالك منيح.<br>كل إصابة لازم تنكتب بتقرير طبي.</div></div>
+<div class="scene" id="st2"><div class="circ">2</div><div class="st">صوّر وخذ<br>التفاصيل</div><div class="ss">مكان الحادث، السيارات،<br>رقم السائق وشركة التأمين.</div></div>
+<div class="scene" id="st3"><div class="circ">3</div><div class="st">احتفظ<br>بكل ورقة</div><div class="ss">تقارير طبية، فواتير، وصولات.<br>ولا ورقة بتنرمى.</div></div>
+<div class="scene" id="st4"><div class="circ">4</div><div class="st">لا توقّع على إشي<br>بسرعة</div><div class="ss">قبل ما توقّع مع شركة التأمين،<br>افحص شو حقّك.</div></div>
+
+<div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+<div class="foot" id="foot">المحامي نمر مصالحة · <b>נימר מסאלחה</b></div>
+
+<div class="scene" id="cta">
+  <div class="ph"></div>
+  <div class="nm">المحامي نمر مصالحة</div>
+  <div class="of">مكتب محاماة · <b>משרד עורכי דין</b> · دبورية</div>
+  <div class="ca">صار معك حادث؟<br>ابعتلنا على الواتساب</div>
+  <div class="btn">054-334-5123</div>
+  <div class="share">ابعت الفيديو لحدا بيسوق كل يوم</div>
+  <div class="disc">المعلومات عامة ولا تُعتبر استشارة قانونية.</div>
+</div>
+
+<script>
+const T=[['s0',0,3.4],['s1',3.4,5.8],['st1',5.8,10.0],['st2',10.0,14.2],['st3',14.2,18.4],['st4',18.4,22.6],['cta',22.6,99]];
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+function clamp(x){return Math.min(Math.max(x,0),1)}
+window.render=function(t){
+  for(const [id,a,b] of T){
+    const el=document.getElementById(id);
+    const first=(a===0);
+    const inP=first?1:ease((t-a)/0.4);
+    const outP=b>90?1:clamp((b-t)/0.25);
+    let op=(t<a||t>b)?0:Math.min(inP,outP);
+    el.style.opacity=op;
+    el.style.transform=`translateY(${(1-inP)*60}px)`;
+  }
+  // hook: 48 punches in from t=0 (already visible), sub appears 0.5s
+  const p=ease(t/0.45);
+  document.getElementById('hk48').style.transform=`scale(${1.25-0.25*p})`;
+  document.getElementById('hk2').style.opacity=ease((t-0.5)/0.4);
+  // dots + footer during steps
+  const inSteps=t>=5.8&&t<22.6;
+  const d=document.getElementById('dots'); d.style.opacity=inSteps?1:0;
+  const idx=Math.floor((t-5.8)/4.2);
+  [...d.children].forEach((c,i)=>c.className=i<=idx?'on':'');
+  document.getElementById('foot').style.opacity=(t<22.6)?1:0;
+  document.getElementById('top').style.opacity=1;
+  // CTA button gentle pulse
+  if(t>22.6){const s=1+0.03*Math.sin((t-22.6)*4);document.querySelector('.btn').style.transform=`scale(${s})`;}
+};
+render(0);
+</script></body></html>
